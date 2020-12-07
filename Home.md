@@ -18,8 +18,56 @@ As useful as .plus & .minus, but .times=* & .share=/
 
 <br/>
 
-Now we're done with most boring
+Now we're done with the most boring
 
-## MyMath.root
+## MyMath.root(double, double)
+
+Calculates root of n power. Easy!
+
+## MyMath.pow(double, double)
+
+Calculates the result of base and power.
+
+## MyMath.log(double)
+
+Calculates the log!
+
+## MyMath.makePow(double, double)
+
+With logs calculates the power!
+
+## MyMath.fact(double)
+
+Calculates the !x.
+
+## MyMath.rowsum(double)
+
+Calculates the sum of a row
+
+## MyMath.sin,cos,tan,cot(double)
+
+Come on! It's obvious!
+
+## MyMath.mod,floor,ceil(double)
+
+Calculates module, floor & ceil of number
+
+## MyMath.minplu(double)
+
+Changes minus to plus & back
+
+## MyMath.round(double)
+Rounds the number
+
+## MyMath.random(double, double)
+Calculates random number between 2 numbers (double min, double max)
+
+## MyMath.e
+
+The **e** number (2.7182818284590452353602874713526)
+
+## MyMath.pi
+
+The **pi** number (3.141592653589793238462643383279)
 
 
