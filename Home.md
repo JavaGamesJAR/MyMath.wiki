@@ -12,9 +12,9 @@ Probably, this method isn't very useful, you can easily use double+double, but..
 
 As useful as MyMath.plus, but instead of double+double, it does double-double
 
-## MyMath.times(double, double) & MyMath.share(double, double)
+## MyMath.times(double, double) & MyMath.div(double, double)
 
-As useful as .plus & .minus, but .times=* & .share=/
+As useful as .plus & .minus, but .times=* & .div=/
 
 <br/>
 
@@ -44,7 +44,7 @@ Calculates the !x.
 
 Calculates the sum of a row
 
-## MyMath.sin,cos,tan,cot(double)
+## MyMath.sin,cos,tan,cot, sec, cosec(double)
 
 Come on! It's obvious!
 
@@ -55,6 +55,9 @@ Calculates module, floor & ceil of number
 ## MyMath.minplu(double)
 
 Changes minus to plus & back
+
+## MyMath.left(double, double)
+Calculates what left after division
 
 ## MyMath.round(double)
 Rounds the number
