@@ -65,6 +65,10 @@ Rounds the number
 ## MyMath.random(double, double)
 Calculates random number between 2 numbers (double min, double max)
 
+## MyMath.toBin, .toHex, .toOct, .BinToDec, .HexToDec, .OctToDec
+
+Converts Bin to Dec, Dec to Bin, Dec to Oct etc
+
 ## MyMath.e
 
 The **e** number (2.7182818284590452353602874713526)
