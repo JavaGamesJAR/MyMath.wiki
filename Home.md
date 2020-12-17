@@ -69,6 +69,14 @@ Calculates random number between 2 numbers (double min, double max)
 
 Converts Bin to Dec, Dec to Bin, Dec to Oct etc
 
+## MyMath.fraction(double num, int downOrUp)
+
+Converts a number to a fraction. If downOrUp = 0 you'll get down, if = 1, you'll get up
+
+## MyMath.nonDecOperations(String num1, String num2, int System)
+
+Does operations with non-dec numbers (you have to type the System (2 bin, 8 octo, 16 hex))
+
 ## MyMath.e
 
 The **e** number (2.7182818284590452353602874713526)
